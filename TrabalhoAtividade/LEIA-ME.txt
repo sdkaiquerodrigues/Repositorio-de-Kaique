@@ -1,7 +1,0 @@
-Boa Boa Prof para logar no adm a senha e login e esse abaixo 
-
-admin@biblioteca.com
-123456
-
-Para realizar o Login normal basta criar o mesmo.
-
